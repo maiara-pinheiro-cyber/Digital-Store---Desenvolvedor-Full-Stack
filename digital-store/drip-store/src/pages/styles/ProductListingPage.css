@@ -1,0 +1,83 @@
+.pagina-listagem {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  padding-top: 40px;
+}
+
+.lateral {
+  flex: 0 0 308px;
+  width: 308px;
+}
+
+.ordenar label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: var(--dark-gray-2);
+}
+
+.ordenar select {
+  width: 308px;
+  height: 60px;
+  padding: 0 16px;
+  border: 1px solid var(--light-gray-2);
+  border-radius: 4px;
+  background-color: var(--white);
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--dark-gray-2);
+}
+
+.filtros {
+  width: 308px;
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: 4px;
+  background-color: var(--white);
+}
+
+.filtros-titulo {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+}
+
+.filtros hr {
+  margin: 16px 0 20px;
+  border: none;
+  border-top: 1px solid var(--light-gray-2);
+}
+
+.limpar-filtros {
+  width: 100%;
+  height: 40px;
+  border: 1px solid var(--primary);
+  border-radius: 4px;
+  background: none;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.resultado {
+  flex: 1;
+  min-width: 0;
+}
+
+.sem-resultado {
+  font-size: 16px;
+  color: var(--dark-gray-3);
+}
+
+@media (max-width: 900px) {
+  .pagina-listagem {
+    flex-direction: column;
+  }
+
+  .lateral,
+  .ordenar select,
+  .filtros {
+    width: 100%;
+  }
+}

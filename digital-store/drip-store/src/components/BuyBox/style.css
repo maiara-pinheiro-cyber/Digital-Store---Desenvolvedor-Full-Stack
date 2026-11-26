@@ -1,0 +1,94 @@
+.buybox {
+  flex: 1;
+  min-width: 280px;
+}
+
+.buybox-nome {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--dark-gray);
+}
+
+.buybox-referencia {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--dark-gray-3);
+}
+
+.buybox-avaliacao {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.buybox-estrelas {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background-color: var(--warning);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.buybox-estrelas img {
+  filter: brightness(0) invert(1);
+}
+
+.buybox-total {
+  font-size: 14px;
+  color: var(--light-gray);
+}
+
+.buybox-precos {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.buybox-preco {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+}
+
+.buybox-preco-antigo {
+  font-size: 16px;
+  color: var(--light-gray-2);
+  text-decoration: line-through;
+}
+
+.buybox-rotulo {
+  margin-top: 24px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dark-gray-3);
+}
+
+.buybox-descricao {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--dark-gray-2);
+}
+
+.buybox-opcoes {
+  margin-top: 24px;
+}
+
+.buybox-comprar {
+  margin-top: 32px;
+  width: 220px;
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--warning);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--white);
+}

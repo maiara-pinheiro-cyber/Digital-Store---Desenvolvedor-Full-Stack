@@ -1,0 +1,45 @@
+.pagina-produto {
+  padding-top: 32px;
+}
+
+.caminho {
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: var(--dark-gray-3);
+}
+
+.caminho a:hover {
+  text-decoration: underline;
+}
+
+.produto-topo {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 70px;
+  flex-wrap: wrap;
+}
+
+.opcao-titulo {
+  margin: 20px 0 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dark-gray-3);
+}
+
+.opcao-titulo:first-child {
+  margin-top: 0;
+}
+
+.produto-nao-encontrado {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  text-align: center;
+}
+
+.produto-nao-encontrado a {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--primary);
+  text-decoration: underline;
+}

@@ -1,0 +1,31 @@
+.secao {
+  margin-bottom: 60px;
+}
+
+.secao-cabecalho {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.secao-cabecalho.centro {
+  justify-content: center;
+}
+
+.secao-titulo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+}
+
+.secao-link {
+  font-size: 18px;
+  color: var(--primary);
+}
+
+.secao-cabecalho.centro .secao-link {
+  position: absolute;
+  right: 0;
+}

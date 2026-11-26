@@ -1,0 +1,75 @@
+.galeria {
+  max-width: 100%;
+}
+
+.galeria-slide {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--white);
+}
+
+.galeria-trilho {
+  display: flex;
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+.galeria-trilho img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.galeria-seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.galeria-seta.esquerda {
+  left: 20px;
+}
+
+.galeria-seta.direita {
+  right: 20px;
+}
+
+.galeria-seta:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.galeria-miniaturas {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  overflow-x: auto;
+}
+
+.miniatura {
+  flex: 0 0 auto;
+  width: 117px;
+  height: 95px;
+  padding: 0;
+  border: 2px solid transparent;
+  background: none;
+}
+
+.miniatura img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.miniatura.selecionada {
+  border-color: var(--primary);
+}
